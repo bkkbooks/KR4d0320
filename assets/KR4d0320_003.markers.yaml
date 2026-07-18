@@ -352,6 +352,7 @@ markers:
   - {type: substitution, offset: 1254, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
   - {type: punctuation, offset: 1255, content: (, id: KR4d0320_krp_003-bkkpn1}
   - {type: substitution, offset: 1255, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
+  - {type: voice, offset: 1255, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1257, content: /, id: KR4d0320_krp_003-bkkpn2}
   - {type: punctuation, offset: 1257, content: ), id: KR4d0320_krp_003-bkkpn3}
   - {type: 'kr:newline', offset: 1257, content: '
@@ -1161,6 +1162,7 @@ markers:
   - {type: substitution, offset: 4282, original: 囘, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20167}}
   - {type: substitution, offset: 4290, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
   - {type: punctuation, offset: 4291, content: (, id: KR4d0320_krp_003-bkkpn4}
+  - {type: voice, offset: 4291, length: 9, name: note, id: n2}
   - {type: punctuation, offset: 4296, content: /, id: KR4d0320_krp_003-bkkpn5}
   - {type: substitution, offset: 4297, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 4300, content: ), id: KR4d0320_krp_003-bkkpn6}
@@ -1429,4 +1431,4 @@ markers:
 
       ', id: KR4d0320_krp_003-bkkkrnewl304}
   back: []
-hash: sha256:508d20357668e90db9ab923eebc083951fb00f168bd785d45ed4243fc468638f
+hash: sha256:a26a4774d8b9db456cbd17006f116161c52531ca0190b9ec866613380efeb260
